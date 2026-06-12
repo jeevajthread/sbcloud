@@ -1,5 +1,4 @@
 
-Even shorter version:
 
 ```markdown
 # Student Portal Application
